@@ -39,7 +39,7 @@
    ├─ fonts/            # 自托管 WOFF2
    └─ img/
       ├─ fxxk-ea-logo.webp
-      ├─ og-image.jpg
+      ├─ og-image.png
       └─ games/         # 三张原创 SVG 封面
 ```
 
