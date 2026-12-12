@@ -1,11 +1,13 @@
-# FXXK EA — 游戏做完了再卖
+# FXXK EA — 还我红警和植物大战僵尸
 
-一家**虚构的**独立游戏发行商官网。项目模仿大型游戏发行商网站的视觉语言：巨大字号、深色画廊、金属徽标、编辑式排版；内容则反过来讲——完整的游戏、诚实的价格、不抽卡、不强制联网、关服后仍可游玩。
+一个**愤怒玩家的恶搞项目**。与 EA 官方无关。我们只是怀念西木。去他妈的 EA，还我红警和植物大战僵尸。
+
+网站模仿大型游戏发行商网站的视觉语言：巨大字号、深色画廊、金属徽标、编辑式排版；内容则是一封写给西木（Westwood Studios）的情书，也是一根竖给 EA 的中指。站内三款“游戏”均为虚构概念，不提供任何真实商品或服务。
 
 **在线站点：** <https://fxxk-ea.github.io/fxxk-ea/>  
 **仓库：** <https://github.com/Fxxk-EA/fxxk-ea>
 
-> FXXK EA 是虚构品牌。本项目是品牌网站与前端设计演示，与 Electronic Arts Inc. 无任何关联。
+> FXXK EA 是愤怒玩家的恶搞项目，与 Electronic Arts Inc. 及西木工作室无任何关联；相关名称与商标归其各自权利人所有。
 
 ## 技术栈
 
@@ -77,6 +79,6 @@ GitHub Pages 会在推送后重新发布。无需 Actions、无需构建产物�
 
 ## 版权与声明
 
-FXXK EA、站内游戏、新闻、人物及数据均为虚构创作。Logo 由项目所有者提供。Anton、Archivo 与 Noto Sans SC 按其各自的 SIL Open Font License 使用。
+FXXK EA 是一个愤怒玩家的恶搞项目；站内游戏、新闻、人物及数据均为虚构创作。Logo 由项目所有者提供。Anton、Archivo 与 Noto Sans SC 按其各自的 SIL Open Font License 使用。
 
-本项目与 Electronic Arts Inc. 无任何关联。“EA”及相关商标归其各自权利人所有。
+本项目与 Electronic Arts Inc. 及西木工作室（Westwood Studios）均无关联。“EA”、Westwood 及相关作品、商标归其各自权利人所有。
