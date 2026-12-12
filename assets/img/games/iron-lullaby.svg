@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">IRON LULLABY — key art</title>
+  <desc id="desc">A colossal angular mech stands in a grey wasteland beneath a pale blue moon, lit by a cold rim light.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050b10"/>
+      <stop offset=".42" stop-color="#132832"/>
+      <stop offset=".72" stop-color="#53676b"/>
+      <stop offset="1" stop-color="#12181a"/>
+    </linearGradient>
+    <radialGradient id="moon" cx=".44" cy=".4" r=".62">
+      <stop offset="0" stop-color="#eef4ef"/>
+      <stop offset=".34" stop-color="#c9d9d8"/>
+      <stop offset=".7" stop-color="#8ea4a6"/>
+      <stop offset="1" stop-color="#73888c"/>
+    </radialGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset=".45" stop-color="#a9d2da" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#a9d2da" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#68787a"/>
+      <stop offset=".2" stop-color="#2b3739"/>
+      <stop offset="1" stop-color="#070a0b"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2=".8">
+      <stop offset="0" stop-color="#4b5a60"/>
+      <stop offset=".22" stop-color="#202b30"/>
+      <stop offset=".56" stop-color="#10171a"/>
+      <stop offset=".82" stop-color="#2a363b"/>
+      <stop offset="1" stop-color="#080c0e"/>
+    </linearGradient>
+    <linearGradient id="metal2" x1=".2" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#64777d"/>
+      <stop offset=".3" stop-color="#2c393e"/>
+      <stop offset=".75" stop-color="#11181b"/>
+      <stop offset="1" stop-color="#050708"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b7ecff"/>
+      <stop offset=".5" stop-color="#5ec2e8"/>
+      <stop offset="1" stop-color="#1d6b8c" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b7c9c8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#b7c9c8" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#b7c9c8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottomShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".4" stop-color="#05080a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#05080a" stop-opacity=".96"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#d5f5ff"/>
+      <stop offset=".25" stop-color="#6bd3ff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#2b8bb8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity=".08"/>
+    </pattern>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".25"/>
+      </feComponentTransfer>
+    </filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1200" fill="url(#sky)"/>
+  <rect width="900" height="1200" fill="url(#halo)"/>
+
+  <g opacity=".85">
+    <circle cx="450" cy="438" r="312" fill="url(#moon)"/>
+    <circle cx="450" cy="438" r="312" fill="none" stroke="#dff3f2" stroke-opacity=".24"/>
+    <circle cx="450" cy="438" r="338" fill="none" stroke="#cbe7e9" stroke-opacity=".12" stroke-dasharray="1 14"/>
+    <g fill="#73878b" opacity=".2">
+      <ellipse cx="353" cy="340" rx="64" ry="48"/>
+      <ellipse cx="535" cy="519" rx="46" ry="60"/>
+      <ellipse cx="488" cy="292" rx="28" ry="21"/>
+      <ellipse cx="590" cy="382" rx="20" ry="32"/>
+      <ellipse cx="311" cy="487" rx="30" ry="20"/>
+    </g>
+    <path d="M50 438h110M740 438h110" stroke="#eaf9f8" stroke-opacity=".25"/>
+    <path d="M450 52v70M450 754v50" stroke="#eaf9f8" stroke-opacity=".16"/>
+  </g>
+
+  <g opacity=".7">
+    <path d="M0 832 94 792l84 30 57-46 86 44 107-32 102 42 88-60 74 38 108-46 100 46v134H0Z" fill="#1b292d"/>
+    <path d="M0 892 106 853l92 28 100-53 93 58 120-35 83 41 92-54 94 36 120-24v124H0Z" fill="#101b1e"/>
+  </g>
+
+  <g opacity=".7" fill="#d5e3e2">
+    <circle cx="164" cy="210" r="1.4"/><circle cx="247" cy="128" r="1"/><circle cx="694" cy="176" r="1.6"/>
+    <circle cx="760" cy="296" r="1"/><circle cx="118" cy="366" r="1.2"/><circle cx="634" cy="86" r="1"/>
+    <circle cx="806" cy="482" r="1.3"/><circle cx="97" cy="545" r="1"/><circle cx="690" cy="615" r="1.2"/>
+  </g>
+
+  <rect x="0" y="910" width="900" height="290" fill="url(#ground)"/>
+  <g opacity=".35" stroke="#a3b8b7" stroke-width=".7">
+    <path d="M0 1015 900 954M0 1080 900 1002M0 1150 900 1060"/>
+    <path d="M150 1200 264 920M320 1200 366 920M760 1200 646 920M580 1200 528 920"/>
+  </g>
+  <rect x="0" y="880" width="900" height="90" fill="url(#fog)" filter="url(#soft)"/>
+
+  <g>
+    <path d="M118 1200 158 1028l52-102 108-82 55 19-38 94-54 120-16 123Z" fill="#050708"/>
+    <path d="M178 1030 228 924l107-75 42 24-84 104-47 138Z" fill="url(#metal)"/>
+    <path d="M250 872 326 848l35 25-99 105-39 56-17-43Z" fill="url(#metal2)"/>
+    <path d="M249 872 326 848l35 25-10 10-88 37-35 48Z" fill="#3e5258" opacity=".55"/>
+    <path d="M232 913 337 856" stroke="#9fddec" stroke-width="1.5" opacity=".6"/>
+    <path d="M204 1006 289 915" stroke="#75cbe3" stroke-width="1" opacity=".38"/>
+
+    <path d="M782 1200 742 1028l-52-102-108-82-55 19 38 94 54 120 16 123Z" fill="#040607"/>
+    <path d="M722 1030 672 924l-107-75-42 24 84 104 47 138Z" fill="url(#metal)"/>
+    <path d="M650 872 574 848l-35 25 99 105 39 56 17-43Z" fill="url(#metal2)"/>
+    <path d="M688 929 588 878l14-13 80 37 23 42Z" fill="#3e5258" opacity=".28"/>
+    <path d="M647 857 728 916" stroke="#b4eaf6" stroke-width="1.2" opacity=".35"/>
+
+    <path d="M294 1200 317 1025l35-90 98-60 103 2 95 59 37 91 23 173Z" fill="url(#metal)"/>
+    <path d="M329 901 388 843l63-28 64 28 58 59-38 81-84 46-84-47Z" fill="url(#metal2)"/>
+    <path d="M349 893 405 857l46-19 45 19 57 37-22 24-79-34-81 33Z" fill="#667b82" opacity=".35"/>
+    <path d="M379 1015 450 959l72 56-31 125-41 30-42-30Z" fill="#080c0e"/>
+    <path d="M450 959v211" stroke="#53666c" stroke-width="2" opacity=".65"/>
+    <path d="M408 1039h84l-42 74Z" fill="url(#lamp)" opacity=".9"/>
+    <path d="M412 1043h76l-38 61Z" fill="#8fe1ff" opacity=".6" filter="url(#glow)"/>
+    <path d="M294 1200 315 1059l49-71 35-18-15 100-34 130Z" fill="#05080a" opacity=".55"/>
+    <path d="M606 1200 585 1059l-49-71-35-18 15 100 34 130Z" fill="#05080a" opacity=".55"/>
+
+    <path d="M410 838 396 806l-10-87 34-54 48-26 1-61 31-30 20 30 1 62 49 28 34 53-12 84-15 37Z" fill="url(#metal2)"/>
+    <path d="M418 640h64l-8-55-24-25-22 25Z" fill="#1b2529"/>
+    <path d="M432 591h37v-74h-37Z" fill="#343f43"/>
+    <path d="M443 520h15v43h-15Z" fill="#9edff3" opacity=".7"/>
+    <path d="M387 716 407 685l83-1 25 34-11 42-107 1Z" fill="#080c0e"/>
+    <path d="M403 715 430 697h64l21 18-5 9-94 2Z" fill="#84dcfa" filter="url(#glow)"/>
+    <path d="M416 738 484 738 470 763 430 763Z" fill="#06090a"/>
+    <path d="M390 756 510 756M386 822 514 822" stroke="#82989e" stroke-width="1" opacity=".5"/>
+    <path d="M409 838 417 807M491 838 483 807" stroke="#b0e9f6" stroke-width="1.2" opacity=".55"/>
+    <path d="M376 688l-21-25 11-43 42-16M524 688l21-25-11-43-42-16" fill="none" stroke="#63777d" stroke-width="7" stroke-linecap="square"/>
+    <path d="M391 852 388 899M509 852 512 899" stroke="#050809" stroke-width="16"/>
+    <path d="M396 839 391 895" stroke="#96d9e9" stroke-width="1.2" opacity=".55"/>
+
+    <path d="M338 870 381 846l40 14-21 56-44 20Z" fill="#26343a"/>
+    <path d="M562 870 519 846l-40 14 21 56 44 20Z" fill="#1b252a"/>
+    <path d="M339 870 381 846l40 14-5 12-36-8-29 17Z" fill="#9ddceb" opacity=".25"/>
+    <path d="M281 1040 345 958l27 10-37 84-48 22Z" fill="#324248" opacity=".7"/>
+    <path d="M619 1040 555 958l-27 10 37 84 48 22Z" fill="#1b2428" opacity=".7"/>
+
+    <g fill="none" stroke="#aee3f1" opacity=".5">
+      <path d="M410 838 396 806l-10-87 34-54 48-26" stroke-width="1.5"/>
+      <path d="M329 901 388 843l63-28" stroke-width="1.1"/>
+      <path d="M294 1200 317 1025l35-90 98-60" stroke-width="1.1"/>
+    </g>
+    <g fill="#ff7a4d">
+      <circle cx="364" cy="925" r="2.5"/><circle cx="548" cy="1000" r="2"/>
+    </g>
+    <g fill="#bff3ff" opacity=".7">
+      <circle cx="420" cy="1042" r="1.8"/><circle cx="500" cy="1082" r="1.2"/>
+      <circle cx="333" cy="970" r="1.2"/><circle cx="589" cy="952" r="1"/>
+    </g>
+  </g>
+
+  <g opacity=".42" fill="#d8e7e5">
+    <circle cx="273" cy="750" r="1"/><circle cx="198" cy="820" r="1.5"/><circle cx="662" cy="726" r="1.2"/>
+    <circle cx="712" cy="841" r="1"/><circle cx="585" cy="670" r="1"/><circle cx="332" cy="697" r="1.1"/>
+    <circle cx="777" cy="905" r="1.4"/><circle cx="137" cy="944" r="1.2"/>
+  </g>
+
+  <rect x="0" y="790" width="900" height="410" fill="url(#bottomShade)"/>
+  <rect width="900" height="1200" fill="url(#scan)"/>
+
+  <g font-family="'Cascadia Code', 'Courier New', monospace" fill="#d7e8e6">
+    <g opacity=".7" font-size="10" letter-spacing="3">
+      <text x="42" y="58">FXXK EA // GAME 01</text>
+      <text x="858" y="58" text-anchor="end">SINGLE-PLAYER</text>
+      <text x="42" y="1166" fill="#91a6a6">A STORY ABOUT THE THINGS WE LEAVE BEHIND</text>
+      <text x="858" y="1166" text-anchor="end" fill="#91a6a6">IRON / LULLABY</text>
+    </g>
+    <g opacity=".38" font-size="8" letter-spacing="2">
+      <text x="42" y="80">BUILD 01.00 / COMPLETE</text>
+      <text x="858" y="80" text-anchor="end">NO NETWORK REQUIRED</text>
+    </g>
+    <g opacity=".5" font-size="8" letter-spacing="1.5">
+      <text x="42" y="986" fill="#8bb1b8">SECTOR 09</text>
+      <text x="42" y="1002" fill="#8bb1b8">SIGNAL: LOST</text>
+      <text x="858" y="986" text-anchor="end" fill="#8bb1b8">ALT 1,240 M</text>
+      <text x="858" y="1002" text-anchor="end" fill="#8bb1b8">TEMP -18°C</text>
+    </g>
+  </g>
+
+  <g stroke="#8bd7e9" fill="none" opacity=".38">
+    <path d="M42 92h34M42 92v34M858 92h-34M858 92v34"/>
+    <path d="M42 1150h34M42 1150v-34M858 1150h-34M858 1150v-34"/>
+  </g>
+
+  <rect width="900" height="1200" filter="url(#grain)" opacity=".26"/>
+  <rect width="900" height="1200" fill="none" stroke="#e9f5f4" stroke-opacity=".12" stroke-width="2"/>
+</svg>

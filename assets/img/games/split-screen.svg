@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">SPLIT SCREEN — key art</title>
+  <desc id="desc">Two bold game controllers cross in front of a diagonal split of electric blue and orange, surrounded by retro halftone and screen-print graphics.</desc>
+  <defs>
+    <pattern id="dotsCream" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.2" fill="#f2e9d7" opacity=".5"/>
+    </pattern>
+    <pattern id="dotsInk" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#070809" opacity=".55"/>
+    </pattern>
+    <pattern id="checks" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#070809"/>
+      <rect x="20" y="20" width="20" height="20" fill="#070809"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#070809" opacity=".055"/>
+    </pattern>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".22"/>
+      </feComponentTransfer>
+    </filter>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="7" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <clipPath id="blueField">
+      <path d="M0 0h423L900 1200H0Z"/>
+    </clipPath>
+    <clipPath id="orangeField">
+      <path d="M423 0H900v1200H900Z"/>
+    </clipPath>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7a3d"/>
+      <stop offset=".55" stop-color="#ff5a2e"/>
+      <stop offset="1" stop-color="#e73d18"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#1f6bff"/>
+      <stop offset=".55" stop-color="#0b4df0"/>
+      <stop offset="1" stop-color="#0734b8"/>
+    </linearGradient>
+    <radialGradient id="creamGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f2e9d7" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#f2e9d7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="16" dy="22" stdDeviation="0" flood-color="#070809" flood-opacity=".9"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1200" fill="url(#orange)"/>
+  <path d="M0 0h423L900 1200H0Z" fill="url(#blue)"/>
+  <path d="M401 0h42L900 1164v36h-42L401 36Z" fill="#f2e9d7"/>
+  <path d="M393 0h22L847 1200h-22Z" fill="#070809"/>
+
+  <g clip-path="url(#blueField)">
+    <rect x="0" y="0" width="560" height="700" fill="url(#dotsCream)" opacity=".22"/>
+    <circle cx="126" cy="218" r="280" fill="url(#creamGlow)"/>
+    <g stroke="#f2e9d7" fill="none" opacity=".22">
+      <circle cx="134" cy="210" r="123"/>
+      <circle cx="134" cy="210" r="158"/>
+      <circle cx="134" cy="210" r="193" stroke-dasharray="2 11"/>
+      <path d="M0 540h900M0 590h900M0 640h900"/>
+    </g>
+    <g fill="#f2e9d7" opacity=".18">
+      <rect x="36" y="842" width="220" height="2"/>
+      <rect x="36" y="852" width="140" height="2"/>
+      <rect x="36" y="862" width="180" height="2"/>
+    </g>
+    <path d="M-70 1100 420-80" stroke="#070809" stroke-opacity=".12" stroke-width="80"/>
+  </g>
+
+  <g clip-path="url(#orangeField)">
+    <rect x="480" y="380" width="500" height="560" fill="url(#dotsInk)" opacity=".35"/>
+    <g stroke="#070809" fill="none" opacity=".22">
+      <circle cx="810" cy="872" r="220"/>
+      <circle cx="810" cy="872" r="258" stroke-dasharray="3 14"/>
+      <path d="M610 0v1200M670 0v1200M730 0v1200" opacity=".4"/>
+    </g>
+    <path d="M624 0 900 418v-86L710 0Z" fill="#f2e9d7" opacity=".25"/>
+  </g>
+
+  <g opacity=".7" fill="#070809">
+    <rect x="46" y="52" width="9" height="9"/>
+    <rect x="62" y="52" width="9" height="9"/>
+    <rect x="78" y="52" width="9" height="9"/>
+    <rect x="94" y="52" width="9" height="9"/>
+    <rect x="110" y="52" width="9" height="9"/>
+    <rect x="126" y="52" width="9" height="9"/>
+    <rect x="142" y="52" width="9" height="9"/>
+    <rect x="158" y="52" width="9" height="9"/>
+    <rect x="174" y="52" width="9" height="9"/>
+    <rect x="722" y="1128" width="9" height="9"/>
+    <rect x="738" y="1128" width="9" height="9"/>
+    <rect x="754" y="1128" width="9" height="9"/>
+    <rect x="770" y="1128" width="9" height="9"/>
+    <rect x="786" y="1128" width="9" height="9"/>
+    <rect x="802" y="1128" width="9" height="9"/>
+    <rect x="818" y="1128" width="9" height="9"/>
+    <rect x="834" y="1128" width="9" height="9"/>
+    <rect x="850" y="1128" width="9" height="9"/>
+  </g>
+
+  <g font-family="'Cascadia Code', 'Courier New', monospace" fill="#f2e9d7">
+    <g font-size="10" letter-spacing="3" opacity=".88">
+      <text x="46" y="94">FXXK EA // GAME 03</text>
+      <text x="854" y="94" text-anchor="end" fill="#070809">COUCH CO-OP</text>
+      <text x="46" y="1132" fill="#070809">1 SOFA / 2 PLAYERS / 0 ACCOUNTS</text>
+      <text x="854" y="1168" text-anchor="end" fill="#070809">SPLIT / SCREEN</text>
+    </g>
+    <g font-size="8" letter-spacing="2" opacity=".56">
+      <text x="46" y="112" fill="#070809">OFFLINE ONLY. ON PURPOSE.</text>
+      <text x="854" y="112" text-anchor="end" fill="#070809">NO WIFI REQUIRED</text>
+    </g>
+  </g>
+
+  <g opacity=".4" stroke="#f2e9d7" fill="none">
+    <path d="M68 96h32M68 96v32M832 96h-32M832 96v32"/>
+    <path d="M68 1108h32M68 1108v-32M832 1108h-32M832 1108v-32"/>
+  </g>
+
+  <g opacity=".48" fill="none" stroke="#f2e9d7">
+    <circle cx="448" cy="602" r="260"/>
+    <circle cx="448" cy="602" r="300" stroke-dasharray="3 16"/>
+    <circle cx="448" cy="602" r="350" opacity=".35"/>
+  </g>
+
+  <g opacity=".22" fill="none" stroke="#070809" stroke-width="2">
+    <path d="M174 466 78 370M702 956 806 1058"/>
+    <path d="M126 398h136M762 1000H630"/>
+  </g>
+
+  <text x="450" y="710" text-anchor="middle" font-family="'Arial Black', Impact, sans-serif" font-size="310" font-weight="900" fill="none" stroke="#f2e9d7" stroke-width="3" opacity=".32" letter-spacing="-18">2P</text>
+
+  <g transform="translate(308 454) rotate(-19)">
+    <path d="M-160-38c10-55 86-78 160-46 74-32 150-9 160 46l-22 118c-6 54-52 70-88 30L0 58l-50 52c-36 40-82 24-88-30Z" fill="#070809" transform="translate(18 24)"/>
+    <path d="M-160-38c10-55 86-78 160-46 74-32 150-9 160 46l-22 118c-6 54-52 70-88 30L0 58l-50 52c-36 40-82 24-88-30Z" fill="#f2e9d7" stroke="#070809" stroke-width="8"/>
+    <path d="M-137-31c9-37 68-53 137-27 69-26 128-10 137 27l-18 96c-4 31-24 43-49 17L0 25l-70 57c-25 26-45 14-49-17Z" fill="#070809" opacity=".1"/>
+    <path d="M-4-44v74" stroke="#070809" stroke-width="8" opacity=".25"/>
+    <g fill="#070809">
+      <rect x="-111" y="-40" width="49" height="16" rx="3"/>
+      <rect x="-92" y="-59" width="16" height="54" rx="3"/>
+    </g>
+    <g fill="#0b4df0">
+      <circle cx="91" cy="-49" r="14"/>
+      <circle cx="120" cy="-24" r="14"/>
+      <circle cx="109" cy="12" r="14"/>
+      <circle cx="71" cy="-13" r="14"/>
+    </g>
+    <g fill="#f2e9d7" stroke="#070809" stroke-width="4">
+      <circle cx="-53" cy="44" r="29"/>
+      <circle cx="62" cy="53" r="29"/>
+    </g>
+    <g fill="#ff5a2e">
+      <rect x="-96" y="94" width="28" height="9" rx="4"/>
+      <rect x="56" y="99" width="28" height="9" rx="4"/>
+    </g>
+    <path d="M-26-30c46 16 72 16 94 0" fill="none" stroke="#070809" stroke-width="4" opacity=".35"/>
+  </g>
+
+  <g transform="translate(602 758) rotate(16)">
+    <path d="M-160-38c10-55 86-78 160-46 74-32 150-9 160 46l-22 118c-6 54-52 70-88 30L0 58l-50 52c-36 40-82 24-88-30Z" fill="#f2e9d7" transform="translate(-18 24)"/>
+    <path d="M-160-38c10-55 86-78 160-46 74-32 150-9 160 46l-22 118c-6 54-52 70-88 30L0 58l-50 52c-36 40-82 24-88-30Z" fill="#070809" stroke="#f2e9d7" stroke-width="8"/>
+    <path d="M-137-31c9-37 68-53 137-27 69-26 128-10 137 27l-18 96c-4 31-24 43-49 17L0 25l-70 57c-25 26-45 14-49-17Z" fill="#f2e9d7" opacity=".06"/>
+    <path d="M-4-44v74" stroke="#f2e9d7" stroke-width="8" opacity=".2"/>
+    <g fill="#f2e9d7">
+      <rect x="-111" y="-40" width="49" height="16" rx="3"/>
+      <rect x="-92" y="-59" width="16" height="54" rx="3"/>
+    </g>
+    <g fill="#ff5a2e">
+      <circle cx="91" cy="-49" r="14"/>
+      <circle cx="120" cy="-24" r="14"/>
+      <circle cx="109" cy="12" r="14"/>
+      <circle cx="71" cy="-13" r="14"/>
+    </g>
+    <g fill="#0b4df0" stroke="#f2e9d7" stroke-width="4">
+      <circle cx="-53" cy="44" r="29"/>
+      <circle cx="62" cy="53" r="29"/>
+    </g>
+    <g fill="#f2e9d7">
+      <rect x="-96" y="94" width="28" height="9" rx="4"/>
+      <rect x="56" y="99" width="28" height="9" rx="4"/>
+    </g>
+    <path d="M-26-30c46 16 72 16 94 0" fill="none" stroke="#f2e9d7" stroke-width="4" opacity=".3"/>
+  </g>
+
+  <g fill="#f2e9d7">
+    <path d="M178 284c12-25 19-32 44-44-25-12-32-19-44-44-12 25-19 32-44 44 25 12 32 19 44 44Z"/>
+    <path d="M744 550c9-19 14-24 33-33-19-9-24-14-33-33-9 19-14 24-33 33 19 9 24 14 33 33Z" opacity=".8"/>
+    <path d="M690 168h5v34h-5zM675 183h35v5h-35z" opacity=".75"/>
+    <path d="M232 1006h5v34h-5zM217 1021h35v5h-35z" opacity=".5"/>
+  </g>
+
+  <g fill="#070809" opacity=".85">
+    <path d="M58 214h44v5H58zM58 226h28v5H58z"/>
+    <path d="M806 942h-44v5h44zM806 954h-28v5h-28z"/>
+  </g>
+
+  <rect width="900" height="1200" fill="url(#scan)"/>
+  <rect width="900" height="1200" filter="url(#grain)" opacity=".24"/>
+  <rect width="900" height="1200" fill="none" stroke="#070809" stroke-opacity=".55" stroke-width="3"/>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "name": "FXXK EA — 游戏做完了再卖",
+  "short_name": "FXXK EA",
+  "description": "一家虚构的独立游戏发行商。完整的游戏，诚实的价格，关服后仍然属于你的服务器。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070809",
+  "theme_color": "#070809",
+  "icons": [
+    {
+      "src": "assets/img/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">LAST SERVER — key art</title>
+  <desc id="desc">A lone server tower glows in a dark machine hall, surrounded by concentric signal rings and a neon perspective grid.</desc>
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".4" r=".75">
+      <stop offset="0" stop-color="#0b2b2e"/>
+      <stop offset=".42" stop-color="#071619"/>
+      <stop offset="1" stop-color="#030607"/>
+    </radialGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#63fff0" stop-opacity=".22"/>
+      <stop offset=".5" stop-color="#21b5c5" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#021012" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#c8fff8" stop-opacity=".95"/>
+      <stop offset=".22" stop-color="#4ffbe8" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#0a5b63" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rack" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#061012"/>
+      <stop offset=".12" stop-color="#1a3437"/>
+      <stop offset=".28" stop-color="#0c1a1d"/>
+      <stop offset=".5" stop-color="#2c4c4f"/>
+      <stop offset=".7" stop-color="#0b191c"/>
+      <stop offset=".9" stop-color="#1b3336"/>
+      <stop offset="1" stop-color="#050b0d"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#203a3d"/>
+      <stop offset=".5" stop-color="#112326"/>
+      <stop offset="1" stop-color="#091416"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4ffbe8" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#7ffcf1" stop-opacity=".8"/>
+      <stop offset=".7" stop-color="#4ffbe8" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#4ffbe8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9fff8" stop-opacity=".55"/>
+      <stop offset=".6" stop-color="#2adfcf" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#2adfcf" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floorFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4ffbe8" stop-opacity=".6"/>
+      <stop offset=".55" stop-color="#4ffbe8" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#4ffbe8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottomShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".42" stop-color="#030607" stop-opacity="0"/>
+      <stop offset="1" stop-color="#030607" stop-opacity=".97"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity=".11"/>
+    </pattern>
+    <pattern id="microGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0v30" fill="none" stroke="#4ffbe8" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".23"/>
+      </feComponentTransfer>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowSmall" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <clipPath id="floorClip">
+      <path d="M0 836h900v364H0Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <rect width="900" height="1200" fill="url(#microGrid)" opacity=".5"/>
+  <circle cx="450" cy="515" r="430" fill="url(#halo)"/>
+
+  <g fill="none" opacity=".55">
+    <circle cx="450" cy="515" r="346" stroke="#4ffbe8" stroke-opacity=".16"/>
+    <circle cx="450" cy="515" r="300" stroke="#4ffbe8" stroke-opacity=".24" stroke-dasharray="2 19"/>
+    <circle cx="450" cy="515" r="254" stroke="#4ffbe8" stroke-opacity=".12"/>
+    <circle cx="450" cy="515" r="386" stroke="#4ffbe8" stroke-opacity=".1" stroke-dasharray="104 280" stroke-width="2"/>
+    <path d="M450 42v94M450 894v60M20 515h84M796 515h84" stroke="#8dfff4" stroke-opacity=".25"/>
+  </g>
+
+  <g opacity=".65">
+    <path d="M0 700 92 726l85-38 74 32 99-58 100 37 80-29 104 48 86-33 80 25 100-35v170H0Z" fill="#051113"/>
+    <g stroke="#3ed9ca" stroke-opacity=".12">
+      <path d="M0 752h900M0 792h900"/>
+    </g>
+    <g fill="#ff5b4a">
+      <circle cx="140" cy="773" r="1.5"/><circle cx="696" cy="761" r="1.5"/><circle cx="800" cy="786" r="1.2"/>
+    </g>
+  </g>
+
+  <g clip-path="url(#floorClip)" opacity=".8">
+    <g stroke="url(#floorFade)" fill="none" stroke-width="1">
+      <path d="M450 760-660 1200M450 760-420 1200M450 760-180 1200M450 760 60 1200M450 760 300 1200M450 760 450 1200M450 760 600 1200M450 760 840 1200M450 760 1080 1200M450 760 1320 1200M450 760 1560 1200"/>
+      <path d="M0 824h900M0 850h900M0 882h900M0 922h900M0 970h900M0 1028h900M0 1098h900M0 1180h900"/>
+    </g>
+    <path d="M0 1200h900v-70L0 1042Z" fill="#031113" opacity=".6"/>
+  </g>
+
+  <ellipse cx="450" cy="907" rx="260" ry="42" fill="#4ffbe8" opacity=".13" filter="url(#soft)"/>
+  <ellipse cx="450" cy="912" rx="185" ry="26" fill="#000" opacity=".6"/>
+
+  <g>
+    <path d="M450 106v214l-32 36v358l-60 42v170h184V756l-60-42V356l-32-36Z" fill="url(#beam)" opacity=".16" filter="url(#soft)"/>
+    <path d="M344 318h212v594H344Z" fill="url(#rack)"/>
+    <path d="M332 300h236v30H332Z" fill="#1b3538"/>
+    <path d="M332 300h236v7H332Z" fill="#77f8eb" opacity=".5"/>
+    <path d="M326 884h248v24H326Z" fill="#0a1719"/>
+    <path d="M326 884h248v3H326Z" fill="#4ffbe8" opacity=".7"/>
+    <path d="M344 318h212v594H344Z" fill="none" stroke="#7af9ed" stroke-opacity=".2"/>
+    <path d="M344 318v594M556 318v594" stroke="#a4fff6" stroke-opacity=".3" stroke-width="1.2"/>
+    <path d="M344 318v594" stroke="#000" stroke-width="12" opacity=".4"/>
+    <path d="M556 318v594" stroke="#000" stroke-width="10" opacity=".4"/>
+
+    <g font-family="'Cascadia Code', 'Courier New', monospace" fill="#a5fff5" opacity=".55" font-size="8" letter-spacing="2">
+      <text x="366" y="344">SERVER / 07</text>
+      <text x="534" y="344" text-anchor="end">LOCAL ONLY</text>
+    </g>
+
+    <g>
+      <rect x="362" y="366" width="176" height="52" fill="url(#panel)" stroke="#7dfff2" stroke-opacity=".15"/>
+      <rect x="371" y="376" width="82" height="7" fill="#041012"/>
+      <rect x="371" y="389" width="134" height="3" fill="#4ffbe8" opacity=".36"/>
+      <rect x="371" y="397" width="100" height="3" fill="#4ffbe8" opacity=".2"/>
+      <circle cx="513" cy="380" r="3" fill="#78ff9a" filter="url(#glowSmall)"/>
+      <circle cx="524" cy="380" r="3" fill="#4ffbe8" filter="url(#glowSmall)"/>
+      <circle cx="513" cy="397" r="2" fill="#ff6b4a"/>
+
+      <rect x="362" y="430" width="176" height="52" fill="url(#panel)" stroke="#7dfff2" stroke-opacity=".15"/>
+      <rect x="371" y="440" width="56" height="7" fill="#041012"/>
+      <rect x="371" y="453" width="142" height="3" fill="#4ffbe8" opacity=".28"/>
+      <rect x="371" y="461" width="87" height="3" fill="#4ffbe8" opacity=".16"/>
+      <circle cx="513" cy="444" r="3" fill="#78ff9a" filter="url(#glowSmall)"/>
+      <circle cx="524" cy="444" r="2" fill="#4ffbe8"/>
+
+      <rect x="362" y="494" width="176" height="52" fill="#081315" stroke="#7dfff2" stroke-opacity=".08"/>
+      <rect x="371" y="504" width="88" height="6" fill="#031012"/>
+      <path d="M371 525h142" stroke="#ff6b4a" stroke-opacity=".35"/>
+      <circle cx="513" cy="508" r="3" fill="#ff5b4a" filter="url(#glowSmall)"/>
+
+      <rect x="362" y="558" width="176" height="52" fill="url(#panel)" stroke="#7dfff2" stroke-opacity=".15"/>
+      <rect x="371" y="568" width="70" height="7" fill="#041012"/>
+      <rect x="371" y="581" width="112" height="3" fill="#4ffbe8" opacity=".32"/>
+      <rect x="371" y="589" width="138" height="3" fill="#4ffbe8" opacity=".15"/>
+      <circle cx="513" cy="572" r="3" fill="#78ff9a" filter="url(#glowSmall)"/>
+      <circle cx="524" cy="572" r="3" fill="#4ffbe8" filter="url(#glowSmall)"/>
+      <circle cx="513" cy="589" r="2" fill="#78ff9a"/>
+
+      <rect x="362" y="622" width="176" height="52" fill="url(#panel)" stroke="#7dfff2" stroke-opacity=".15"/>
+      <rect x="371" y="632" width="98" height="7" fill="#041012"/>
+      <rect x="371" y="645" width="128" height="3" fill="#4ffbe8" opacity=".24"/>
+      <rect x="371" y="653" width="76" height="3" fill="#4ffbe8" opacity=".14"/>
+      <circle cx="513" cy="636" r="3" fill="#4ffbe8" filter="url(#glowSmall)"/>
+      <circle cx="524" cy="636" r="2" fill="#78ff9a"/>
+
+      <rect x="362" y="686" width="176" height="52" fill="#050d0f" stroke="#7dfff2" stroke-opacity=".07"/>
+      <rect x="371" y="696" width="60" height="6" fill="#031012"/>
+      <path d="M371 715h100" stroke="#4ffbe8" stroke-opacity=".17"/>
+      <circle cx="513" cy="700" r="3" fill="#ff5b4a"/>
+
+      <rect x="362" y="750" width="176" height="52" fill="url(#panel)" stroke="#7dfff2" stroke-opacity=".14"/>
+      <rect x="371" y="760" width="102" height="7" fill="#041012"/>
+      <rect x="371" y="773" width="146" height="3" fill="#4ffbe8" opacity=".2"/>
+      <rect x="371" y="781" width="91" height="3" fill="#4ffbe8" opacity=".13"/>
+      <circle cx="513" cy="764" r="3" fill="#78ff9a" filter="url(#glowSmall)"/>
+      <circle cx="524" cy="764" r="2" fill="#4ffbe8"/>
+
+      <rect x="362" y="814" width="176" height="52" fill="url(#panel)" stroke="#7dfff2" stroke-opacity=".13"/>
+      <rect x="371" y="824" width="78" height="7" fill="#041012"/>
+      <rect x="371" y="837" width="124" height="3" fill="#4ffbe8" opacity=".2"/>
+      <circle cx="513" cy="828" r="3" fill="#4ffbe8" filter="url(#glowSmall)"/>
+      <circle cx="524" cy="828" r="2" fill="#78ff9a"/>
+    </g>
+
+    <rect x="550" y="366" width="8" height="500" fill="#4ffbe8" opacity=".45" filter="url(#glowSmall)"/>
+    <rect x="550" y="366" width="3" height="500" fill="#d9fffb"/>
+    <path d="M358 366v500" stroke="#4ffbe8" stroke-opacity=".25" stroke-width="2"/>
+
+    <g opacity=".7">
+      <path d="M334 310h10v560h-10Z" fill="#000" opacity=".4"/>
+      <path d="M560 320h8v580h-8Z" fill="#000" opacity=".5"/>
+      <path d="M368 852v44M532 852v44" stroke="#1b3739" stroke-width="9"/>
+    </g>
+  </g>
+
+  <circle cx="450" cy="308" r="9" fill="#ff5b4a" opacity=".9" filter="url(#glow)"/>
+  <circle cx="450" cy="308" r="17" fill="none" stroke="#ff5b4a" stroke-opacity=".25"/>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M370 900c-80 44-126 96-178 176" stroke="#0d2123" stroke-width="16"/>
+    <path d="M370 900c-80 44-126 96-178 176" stroke="#3bddcf" stroke-opacity=".24" stroke-width="2"/>
+    <path d="M530 900c86 26 134 88 176 176" stroke="#0d2123" stroke-width="13"/>
+    <path d="M530 900c86 26 134 88 176 176" stroke="#3bddcf" stroke-opacity=".2" stroke-width="2"/>
+    <path d="M390 904c-30 80-38 170-28 264" stroke="#0a191b" stroke-width="9"/>
+    <path d="M390 904c-30 80-38 170-28 264" stroke="#ff5b4a" stroke-opacity=".2" stroke-width="1.5"/>
+  </g>
+
+  <g opacity=".8">
+    <rect x="240" y="844" width="44" height="3" fill="#4ffbe8" opacity=".3"/>
+    <rect x="614" y="866" width="58" height="3" fill="#4ffbe8" opacity=".25"/>
+    <rect x="188" y="930" width="76" height="2" fill="#4ffbe8" opacity=".16"/>
+  </g>
+
+  <g fill="#83fff4" opacity=".5">
+    <circle cx="268" cy="603" r="1.2"/><circle cx="660" cy="438" r="1.4"/><circle cx="712" cy="687" r="1"/>
+    <circle cx="181" cy="492" r="1"/><circle cx="614" cy="659" r="1.2"/><circle cx="295" cy="716" r="1"/>
+    <circle cx="755" cy="360" r="1"/><circle cx="146" cy="665" r="1.4"/>
+  </g>
+
+  <g stroke="#55fff0" stroke-opacity=".26" fill="none">
+    <path d="M208 320h72M208 320v72M692 320h-72M692 320v72"/>
+    <path d="M208 910h72M208 910v-72M692 910h-72M692 910v-72"/>
+  </g>
+
+  <g font-family="'Cascadia Code', 'Courier New', monospace" fill="#cffff9">
+    <g opacity=".75" font-size="10" letter-spacing="3">
+      <text x="42" y="58">FXXK EA // GAME 02</text>
+      <text x="858" y="58" text-anchor="end">SELF-HOSTED</text>
+      <text x="42" y="1166" fill="#75a6a3">WHEN THE OFFICIAL LIGHTS GO OUT, YOURS STAY ON.</text>
+      <text x="858" y="1166" text-anchor="end" fill="#75a6a3">LAST / SERVER</text>
+    </g>
+    <g opacity=".4" font-size="8" letter-spacing="2">
+      <text x="42" y="80">UPTIME: 00:00:00 / FOREVER</text>
+      <text x="858" y="80" text-anchor="end">NO ONLINE CHECK</text>
+      <text x="858" y="1046" text-anchor="end">NODE 214</text>
+      <text x="858" y="1062" text-anchor="end">STATUS: YOURS</text>
+    </g>
+  </g>
+
+  <g opacity=".32" stroke="#4ffbe8" fill="none">
+    <path d="M78 438v160M82 438h20M82 598h20"/>
+    <path d="M822 664v-150M818 664h-20M818 514h-20"/>
+  </g>
+
+  <rect x="0" y="720" width="900" height="480" fill="url(#bottomShade)"/>
+  <rect width="900" height="1200" fill="url(#scan)"/>
+  <rect width="900" height="1200" filter="url(#grain)" opacity=".3"/>
+  <rect width="900" height="1200" fill="none" stroke="#d8fffb" stroke-opacity=".1" stroke-width="2"/>
+</svg>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — 这一页不存在 | FXXK EA</title>
+  <meta name="description" content="页面不存在。至少我们没有把它从你的游戏库里删掉。">
+  <meta name="theme-color" content="#070809">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/fxxk-ea/assets/img/favicon-32.png" sizes="32x32">
+  <link rel="stylesheet" href="/fxxk-ea/assets/css/style.css">
+  <style>
+    .error-page {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      min-height: 100svh;
+      overflow: hidden;
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .error-page::before {
+      position: absolute;
+      inset: 0;
+      content: "";
+      opacity: 0.45;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 100px 100px;
+      -webkit-mask-image: radial-gradient(ellipse at center, black, transparent 75%);
+      mask-image: radial-gradient(ellipse at center, black, transparent 75%);
+    }
+
+    .error-page__nav {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-block: 24px;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .error-page__nav img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+    }
+
+    .error-page__nav a {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .error-page__nav a:hover {
+      color: var(--blue-bright);
+    }
+
+    .error-page__main {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: clamp(30px, 7vw, 110px);
+      flex: 1;
+      padding-block: 70px;
+    }
+
+    .error-page__code {
+      color: transparent;
+      font-family: var(--font-display);
+      font-size: clamp(180px, 30vw, 460px);
+      line-height: 0.7;
+      letter-spacing: -0.04em;
+      -webkit-text-stroke: 1px rgba(243, 243, 238, 0.65);
+    }
+
+    .error-page__code span {
+      color: var(--blue-bright);
+      -webkit-text-stroke: 0;
+    }
+
+    .error-page__copy {
+      max-width: 500px;
+    }
+
+    .error-page__copy .eyebrow {
+      margin-bottom: 22px;
+      color: var(--blue-pale);
+    }
+
+    .error-page__copy h1 {
+      font-family: var(--font-cn);
+      font-size: clamp(36px, 4.2vw, 62px);
+      font-weight: 900;
+      line-height: 1.24;
+      letter-spacing: -0.05em;
+    }
+
+    .error-page__copy p {
+      margin-top: 22px;
+      color: var(--muted-on-dark);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .error-page__copy .btn {
+      margin-top: 32px;
+    }
+
+    .error-page__foot {
+      position: relative;
+      z-index: 1;
+      padding-block: 22px;
+      border-top: 1px solid var(--line-dark);
+      color: rgba(243, 243, 238, 0.36);
+      font-family: var(--font-mono);
+      font-size: 8px;
+      letter-spacing: 0.05em;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 780px) {
+      .error-page__main {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding-block: 48px;
+      }
+
+      .error-page__code {
+        font-size: clamp(160px, 50vw, 280px);
+      }
+
+      .error-page__copy h1 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="error-page">
+    <div class="shell error-page__nav">
+      <a href="/fxxk-ea/" aria-label="返回 FXXK EA 首页">
+        <img src="/fxxk-ea/assets/img/fxxk-ea-logo.webp" alt="FXXK EA" width="1500" height="1500">
+      </a>
+      <a href="/fxxk-ea/">返回首页 <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <main class="shell error-page__main" id="main">
+      <p class="error-page__code" aria-hidden="true">4<span>0</span>4</p>
+      <div class="error-page__copy">
+        <p class="eyebrow">ERROR / PAGE NOT FOUND</p>
+        <h1>这一页不存在。</h1>
+        <p>至少我们没有把它从你的游戏库里删掉。你输入的地址可能拼错了、被移除了，或者从一开始就是一段虚构的营销文案。</p>
+        <p>回到首页，看看一家虚构公司如何认真地把游戏做完。</p>
+        <a class="btn btn--primary" href="/fxxk-ea/">回到首页 <span aria-hidden="true">↗</span></a>
+      </div>
+    </main>
+
+    <div class="shell error-page__foot">
+      <p>FXXK EA 是虚构品牌。本页面与 Electronic Arts Inc. 无任何关联。没有游戏在 404 中受到伤害。</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Local tooling and OS noise
+.tmp-*
+.font-text.txt
+.css-*.css
+.preview/
+.preview-tools/
+.edge-profile/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep deployment marker and all site assets
+!.nojekyll
