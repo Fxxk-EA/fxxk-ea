@@ -1687,7 +1687,11 @@ section[id] {
 
 .studio-card__logo-frame img {
   width: 100%;
+  max-width: 251px;
   height: auto;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
 }
 
 .studio-card__visual-foot {
