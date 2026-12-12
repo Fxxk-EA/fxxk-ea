@@ -216,7 +216,7 @@ sup {
   background: var(--ink);
   color: var(--paper);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -337,7 +337,7 @@ sup {
   margin-top: 7px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 7px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.15em;
 }
@@ -531,7 +531,7 @@ sup {
   gap: 12px;
   color: rgba(243, 243, 238, 0.55);
   font-family: var(--font-mono);
-  font-size: 9.5px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.16em;
   line-height: 1.5;
@@ -795,7 +795,7 @@ sup {
   z-index: 2;
   color: rgba(243, 243, 238, 0.5);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 600;
   line-height: 1.55;
   letter-spacing: 0.14em;
@@ -831,7 +831,7 @@ sup {
   align-self: center;
   color: rgba(243, 243, 238, 0.52);
   font-family: var(--font-mono);
-  font-size: 8.5px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.15em;
   text-transform: uppercase;
@@ -863,7 +863,7 @@ sup {
   margin-bottom: 7px;
   color: rgba(243, 243, 238, 0.58);
   font-family: var(--font-mono);
-  font-size: 7.5px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.13em;
 }
@@ -941,7 +941,7 @@ section[id] {
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 8.5px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.14em;
   line-height: 1.5;
@@ -1035,7 +1035,7 @@ section[id] {
 .micro-note {
   color: var(--muted-on-dark);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.06em;
 }
 
@@ -1140,7 +1140,7 @@ section[id] {
   margin-top: 28px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -1185,7 +1185,7 @@ section[id] {
 .stat__label {
   margin-top: 25px;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -1212,7 +1212,7 @@ section[id] {
   margin-bottom: 10px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -1338,7 +1338,7 @@ section[id] {
   gap: 12px;
   color: rgba(255, 255, 255, 0.82);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1455,7 +1455,7 @@ section[id] {
 .game-card__heading > span {
   color: var(--blue-bright);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.1em;
 }
 
@@ -1482,7 +1482,7 @@ section[id] {
   border-top: 1px solid var(--line-dark);
   color: rgba(243, 243, 238, 0.58);
   font-family: var(--font-mono);
-  font-size: 7.5px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.1em;
 }
@@ -1498,7 +1498,7 @@ section[id] {
   margin-top: 44px;
   color: rgba(243, 243, 238, 0.56);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.06em;
   line-height: 1.7;
 }
@@ -1657,7 +1657,7 @@ section[id] {
   border-bottom: 1px solid var(--line);
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.1em;
 }
@@ -1708,7 +1708,7 @@ section[id] {
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 7px;
+  font-size: 10px;
   font-weight: 600;
   line-height: 1.7;
   letter-spacing: 0.06em;
@@ -1727,7 +1727,7 @@ section[id] {
 
 .studio-card__body .eyebrow {
   color: var(--blue-pale);
-  font-size: 8px;
+  font-size: 10px;
 }
 
 .studio-card__body h3 {
@@ -1769,7 +1769,7 @@ section[id] {
   margin-bottom: 5px;
   color: rgba(243, 243, 238, 0.58);
   font-family: var(--font-mono);
-  font-size: 7.5px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.1em;
 }
@@ -1817,7 +1817,7 @@ section[id] {
   padding-top: 28px;
   color: rgba(243, 243, 238, 0.58);
   font-family: var(--font-mono);
-  font-size: 7.5px;
+  font-size: 10px;
   line-height: 1.8;
 }
 
@@ -1831,7 +1831,7 @@ section[id] {
   border-top: 1px solid rgba(255, 255, 255, 0.3);
   color: rgba(255, 255, 255, 0.84);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   line-height: 1.7;
 }
 
@@ -1839,7 +1839,7 @@ section[id] {
   display: block;
   margin-bottom: 3px;
   color: rgba(255, 255, 255, 0.62);
-  font-size: 7px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.1em;
 }
@@ -1962,7 +1962,7 @@ section[id] {
   border-radius: 100px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 7px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.08em;
   white-space: nowrap;
@@ -2058,7 +2058,7 @@ section[id] {
 .news-item__date {
   color: var(--blue-bright);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.08em;
 }
@@ -2130,7 +2130,7 @@ section[id] {
 .news-item__sign {
   color: var(--blue-pale);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.08em;
 }
 
@@ -2237,7 +2237,7 @@ section[id] {
   margin-top: 0.2em;
   color: rgba(255, 255, 255, 0.8);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.08em;
 }
@@ -2248,7 +2248,7 @@ section[id] {
   border-top: 1px solid rgba(255, 255, 255, 0.3);
   color: rgba(255, 255, 255, 0.82);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.07em;
 }
 
@@ -2314,7 +2314,7 @@ section[id] {
 .disclaimer__facts span {
   color: var(--blue);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.1em;
 }
@@ -2339,7 +2339,7 @@ section[id] {
   margin-top: 24px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   line-height: 1.8;
 }
 
@@ -2386,7 +2386,7 @@ section[id] {
 .footer__brand p {
   color: rgba(243, 243, 238, 0.56);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.1em;
   line-height: 1.7;
 }
@@ -2404,7 +2404,7 @@ section[id] {
   margin-top: 22px;
   color: var(--blue-bright);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.1em;
 }
 
@@ -2425,7 +2425,7 @@ section[id] {
   margin-bottom: 8px;
   color: rgba(243, 243, 238, 0.56);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.12em;
 }
 
@@ -2464,7 +2464,7 @@ section[id] {
   border-top: 1px solid var(--line-dark);
   color: rgba(243, 243, 238, 0.55);
   font-family: var(--font-mono);
-  font-size: 7.5px;
+  font-size: 10px;
   line-height: 1.8;
   letter-spacing: 0.025em;
 }
@@ -2560,7 +2560,7 @@ section[id] {
 .mobile-nav__links a span {
   color: var(--blue-bright);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.1em;
 }
@@ -2586,7 +2586,7 @@ section[id] {
 .mobile-nav__foot p {
   color: rgba(243, 243, 238, 0.56);
   font-family: var(--font-mono);
-  font-size: 7.5px;
+  font-size: 10px;
   line-height: 1.7;
   letter-spacing: 0.08em;
   text-align: right;
@@ -2691,7 +2691,7 @@ body.menu-open {
   z-index: 1;
   color: var(--white);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -2703,7 +2703,7 @@ body.menu-open {
 
 .game-dialog__body .eyebrow {
   color: var(--blue-pale);
-  font-size: 8px;
+  font-size: 10px;
 }
 
 .game-dialog__body h2 {
@@ -2745,7 +2745,7 @@ body.menu-open {
   background: #0c0e12;
   color: rgba(243, 243, 238, 0.72);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.04em;
   line-height: 1.7;
 }
@@ -2769,7 +2769,7 @@ body.menu-open {
   margin-bottom: 5px;
   color: rgba(243, 243, 238, 0.56);
   font-family: var(--font-mono);
-  font-size: 7.5px;
+  font-size: 10px;
   letter-spacing: 0.1em;
 }
 
@@ -2782,7 +2782,7 @@ body.menu-open {
   margin-top: 30px;
   color: rgba(243, 243, 238, 0.54);
   font-family: var(--font-mono);
-  font-size: 7.5px;
+  font-size: 10px;
   line-height: 1.7;
 }
 
@@ -2986,7 +2986,7 @@ body.dialog-open {
   }
 
   .hero__facts dt {
-    font-size: 6.5px;
+    font-size: 10px;
   }
 
   .hero__facts dd {
@@ -3394,7 +3394,7 @@ body.dialog-open {
   }
 
   .utility-bar {
-    font-size: 7.5px;
+    font-size: 10px;
     letter-spacing: 0.1em;
   }
 
@@ -3413,7 +3413,7 @@ body.dialog-open {
 
   .brand__text small {
     margin-top: 5px;
-    font-size: 6px;
+    font-size: 10px;
   }
 
   .menu-toggle {
@@ -3492,7 +3492,7 @@ body.dialog-open {
   }
 
   .hero__facts dt {
-    font-size: 6.5px;
+    font-size: 10px;
   }
 
   .hero__facts dd {
@@ -3511,7 +3511,7 @@ body.dialog-open {
 
   .section-head {
     gap: 12px;
-    font-size: 7.5px;
+    font-size: 10px;
   }
 
   .manifesto__lead {
@@ -3562,7 +3562,7 @@ body.dialog-open {
   .stat__label {
     min-height: 30px;
     margin-top: 18px;
-    font-size: 7.5px;
+    font-size: 10px;
   }
 
   .stat__sub {
@@ -3605,7 +3605,7 @@ body.dialog-open {
 
   .studio-card__visual-top,
   .studio-card__visual-foot {
-    font-size: 6.5px;
+    font-size: 10px;
   }
 
   .studio-card__logo-frame {
@@ -3637,7 +3637,7 @@ body.dialog-open {
   }
 
   .studios__foot {
-    font-size: 7.5px;
+    font-size: 10px;
   }
 
   .game-grid {
@@ -3660,7 +3660,7 @@ body.dialog-open {
   }
 
   .game-card__cn {
-    font-size: 9px;
+    font-size: 10px;
   }
 
   .game-card__action {
