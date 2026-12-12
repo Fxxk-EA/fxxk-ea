@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>免责声明 — FXXK EA 恶搞项目</title>
+  <meta name="description" content="FXXK EA 是一个愤怒玩家的恶搞项目，不是公司，与 EA 官方无关。完整免责声明与权利说明。">
+  <meta name="theme-color" content="#070809">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://fxxk-ea.github.io/fxxk-ea/disclaimer.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="FXXK EA">
+  <meta property="og:title" content="免责声明 — FXXK EA">
+  <meta property="og:description" content="FXXK EA 只是一个恶搞项目，不是公司，与 EA 官方无关。站内一切游戏、新闻与招聘内容均为虚构。">
+  <meta property="og:url" content="https://fxxk-ea.github.io/fxxk-ea/disclaimer.html">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32">
+  <link rel="icon" href="assets/img/favicon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .legal-page {
+      background: var(--paper);
+    }
+
+    .legal-utility {
+      background: var(--ink);
+      color: var(--paper);
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .legal-utility .shell {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 34px;
+    }
+
+    .legal-utility p {
+      white-space: nowrap;
+    }
+
+    .legal-utility__mid {
+      color: rgba(243, 243, 238, 0.58);
+    }
+
+    .legal-utility a {
+      color: var(--blue-pale);
+      transition: color 0.2s ease;
+    }
+
+    .legal-utility a:hover {
+      color: var(--white);
+    }
+
+    .legal-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid var(--line);
+      background: rgba(243, 243, 238, 0.95);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+    }
+
+    .legal-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 76px;
+    }
+
+    .legal-header .brand img {
+      width: 46px;
+      height: 46px;
+    }
+
+    .legal-header .brand__text {
+      font-size: 13px;
+    }
+
+    .legal-header .brand__text small {
+      font-size: 6px;
+    }
+
+    .legal-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .legal-back span {
+      color: var(--blue);
+      font-size: 14px;
+      transition: transform 0.25s var(--ease-out);
+    }
+
+    .legal-back:hover {
+      color: var(--blue);
+    }
+
+    .legal-back:hover span {
+      transform: translate(3px, -3px);
+    }
+
+    .legal-hero {
+      position: relative;
+      overflow: hidden;
+      padding-block: clamp(68px, 9vw, 138px) clamp(42px, 6vw, 78px);
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .legal-hero::before {
+      position: absolute;
+      inset: 0;
+      content: "";
+      opacity: 0.5;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+      background-size: 110px 110px;
+      -webkit-mask-image: radial-gradient(ellipse at 70% 30%, black, transparent 72%);
+      mask-image: radial-gradient(ellipse at 70% 30%, black, transparent 72%);
+    }
+
+    .legal-hero::after {
+      position: absolute;
+      top: -120px;
+      right: -100px;
+      width: 620px;
+      height: 620px;
+      border-radius: 50%;
+      content: "";
+      background: radial-gradient(circle, rgba(11, 87, 239, 0.34), transparent 66%);
+      filter: blur(12px);
+      pointer-events: none;
+    }
+
+    .legal-hero__ghost {
+      position: absolute;
+      right: -0.04em;
+      bottom: -0.1em;
+      color: transparent;
+      font-family: var(--font-display);
+      font-size: clamp(200px, 32vw, 510px);
+      line-height: 0.7;
+      letter-spacing: -0.03em;
+      -webkit-text-stroke: 1px rgba(255, 255, 255, 0.07);
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .legal-hero__inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .legal-hero .eyebrow {
+      margin-bottom: clamp(24px, 3vw, 38px);
+    }
+
+    .legal-hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(82px, 13vw, 210px);
+      font-weight: 400;
+      line-height: 0.8;
+      letter-spacing: 0.005em;
+    }
+
+    .legal-hero h1 span {
+      color: var(--blue-bright);
+    }
+
+    .legal-hero__bottom {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+      align-items: end;
+      gap: clamp(32px, 6vw, 100px);
+      margin-top: clamp(42px, 6vw, 72px);
+      padding-top: 25px;
+      border-top: 1px solid var(--line-dark);
+    }
+
+    .legal-hero__bottom > p {
+      max-width: 700px;
+      color: rgba(243, 243, 238, 0.64);
+      font-size: 14px;
+      line-height: 1.95;
+    }
+
+    .legal-hero__bottom strong {
+      color: var(--paper);
+      font-weight: 700;
+    }
+
+    .legal-hero__meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 22px 36px;
+    }
+
+    .legal-hero__meta dt {
+      margin-bottom: 7px;
+      color: rgba(243, 243, 238, 0.56);
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .legal-hero__meta dd {
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .legal-layout {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 850px);
+      justify-content: space-between;
+      gap: clamp(36px, 6vw, 90px);
+      align-items: start;
+      padding-block: clamp(58px, 8vw, 110px);
+    }
+
+    .legal-toc {
+      position: sticky;
+      top: 110px;
+    }
+
+    .legal-toc__label {
+      margin-bottom: 14px;
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+    }
+
+    .legal-toc nav {
+      display: grid;
+      border-top: 1px solid var(--line);
+    }
+
+    .legal-toc nav a {
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 11.5px;
+      line-height: 1.5;
+      transition: color 0.2s ease, padding-left 0.25s var(--ease-out);
+    }
+
+    .legal-toc nav a:hover {
+      padding-left: 5px;
+      color: var(--blue);
+    }
+
+    .legal-toc__back {
+      display: inline-block;
+      margin-top: 24px;
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .legal-toc__back:hover {
+      color: var(--blue);
+    }
+
+    .legal-summary {
+      margin-bottom: clamp(46px, 6vw, 72px);
+      padding: clamp(24px, 3.5vw, 40px);
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .legal-summary__label {
+      margin-bottom: 17px;
+      color: var(--blue-bright);
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .legal-summary p {
+      color: var(--paper);
+      font-family: var(--font-cn);
+      font-size: clamp(15px, 1.6vw, 18px);
+      font-weight: 500;
+      line-height: 1.9;
+      letter-spacing: -0.015em;
+    }
+
+    .legal-summary p + p {
+      margin-top: 14px;
+    }
+
+    .legal-summary .legal-summary__en {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line-dark);
+      color: rgba(243, 243, 238, 0.6);
+      font-family: var(--font-body);
+      font-size: 11.5px;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 1.8;
+    }
+
+    .legal-content section {
+      margin-bottom: clamp(38px, 5vw, 58px);
+      padding-bottom: clamp(38px, 5vw, 58px);
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 110px;
+    }
+
+    .legal-content section:last-of-type {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .legal-section__index {
+      margin-bottom: 13px;
+      color: var(--blue);
+      font-family: var(--font-mono);
+      font-size: 8.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .legal-content h2 {
+      margin-bottom: 18px;
+      font-family: var(--font-cn);
+      font-size: clamp(22px, 2.4vw, 31px);
+      font-weight: 900;
+      line-height: 1.35;
+      letter-spacing: -0.035em;
+    }
+
+    .legal-content p,
+    .legal-content li {
+      color: #414340;
+      font-size: 14px;
+      line-height: 1.95;
+    }
+
+    .legal-content .legal-summary p {
+      color: var(--paper);
+    }
+
+    .legal-content .legal-summary p.legal-summary__label {
+      color: var(--blue-bright);
+    }
+
+    .legal-content .legal-summary p.legal-summary__en {
+      color: rgba(243, 243, 238, 0.64);
+    }
+
+    .legal-content p + p {
+      margin-top: 13px;
+    }
+
+    .legal-content a {
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .legal-content .btn {
+      margin-top: 24px;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .legal-content .btn:hover {
+      color: var(--ink);
+    }
+
+    .legal-content ul {
+      display: grid;
+      gap: 9px;
+      margin-top: 17px;
+    }
+
+    .legal-content li {
+      position: relative;
+      padding-left: 17px;
+    }
+
+    .legal-content li::before {
+      position: absolute;
+      top: 0.8em;
+      left: 0;
+      width: 5px;
+      height: 5px;
+      content: "";
+      background: var(--blue);
+    }
+
+    .legal-updated {
+      margin-top: 42px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 8px;
+      line-height: 1.8;
+    }
+
+    .legal-footer {
+      padding-block: 26px;
+      border-top: 1px solid var(--line-dark);
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .legal-footer__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 26px;
+      color: rgba(243, 243, 238, 0.58);
+      font-family: var(--font-mono);
+      font-size: 8px;
+      line-height: 1.8;
+      letter-spacing: 0.03em;
+    }
+
+    .legal-footer__inner a {
+      color: var(--blue-pale);
+      white-space: nowrap;
+    }
+
+    .legal-footer__inner a:hover {
+      color: var(--white);
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      border: 0;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    @media (max-width: 900px) {
+      .legal-utility__mid {
+        display: none;
+      }
+
+      .legal-hero__bottom {
+        grid-template-columns: 1fr;
+        gap: 26px;
+      }
+
+      .legal-hero__meta {
+        justify-content: flex-start;
+      }
+
+      .legal-layout {
+        grid-template-columns: 1fr;
+        gap: 38px;
+      }
+
+      .legal-toc {
+        position: static;
+        padding-bottom: 22px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .legal-toc nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 24px;
+      }
+
+      .legal-toc__back {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .legal-utility {
+        font-size: 7px;
+      }
+
+      .legal-utility .shell {
+        min-height: 30px;
+        gap: 12px;
+      }
+
+      .legal-header__inner {
+        min-height: 64px;
+      }
+
+      .legal-header .brand img {
+        width: 40px;
+        height: 40px;
+      }
+
+      .legal-back {
+        font-size: 8px;
+      }
+
+      .legal-hero {
+        padding-top: 54px;
+      }
+
+      .legal-hero h1 {
+        font-size: clamp(58px, 17vw, 92px);
+      }
+
+      .legal-hero__ghost {
+        font-size: 66vw;
+      }
+
+      .legal-hero__bottom > p {
+        font-size: 13px;
+      }
+
+      .legal-hero__meta {
+        gap: 18px 24px;
+      }
+
+      .legal-toc nav {
+        grid-template-columns: 1fr;
+      }
+
+      .legal-summary {
+        padding: 22px;
+      }
+
+      .legal-summary p {
+        font-size: 14px;
+      }
+
+      .legal-summary .legal-summary__en {
+        font-size: 10.5px;
+      }
+
+      .legal-content p,
+      .legal-content li {
+        font-size: 13px;
+      }
+
+      .legal-footer__inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+<body class="legal-page">
+  <a class="skip-link" href="#legal-main">跳到主要内容</a>
+
+  <div class="legal-utility">
+    <div class="shell">
+      <p>FXXK EA / DISCLAIMER</p>
+      <p class="legal-utility__mid">PARODY PROJECT — NOT AFFILIATED WITH EA</p>
+      <a href="index.html">返回网站 <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <header class="legal-header">
+    <div class="shell legal-header__inner">
+      <a class="brand" href="index.html" aria-label="FXXK EA 首页">
+        <img src="assets/img/fxxk-ea-logo.webp" alt="" width="58" height="58">
+        <span class="brand__text">FXXK EA<small>PARODY / NOT EA</small></span>
+      </a>
+      <a class="legal-back" href="index.html">← 返回网站</a>
+    </div>
+  </header>
+
+  <main id="legal-main">
+    <section class="legal-hero" aria-labelledby="legal-title">
+      <div class="legal-hero__ghost" aria-hidden="true">LEGAL</div>
+      <div class="shell legal-hero__inner">
+        <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> DISCLAIMER / LEGAL NOTICE / 06</p>
+        <h1 id="legal-title">PARODY,<br>NOT A<br><span>COMPANY.</span></h1>
+        <div class="legal-hero__bottom">
+          <p><strong>FXXK EA 是一个愤怒玩家制作的戏仿与恶搞项目，不是一家公司。</strong> 本站不代表 EA、西木工作室或任何真实主体，也没有获得它们的授权、赞助或认可。站内的一切游戏、新闻、招聘与数据均为虚构。</p>
+          <dl class="legal-hero__meta" aria-label="免责声明信息">
+            <div><dt>生效日期</dt><dd>2026.12.12</dd></div>
+            <div><dt>项目性质</dt><dd>戏仿 / 个人项目</dd></div>
+            <div><dt>官方关联</dt><dd>无</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <div class="shell legal-layout">
+      <aside class="legal-toc" aria-label="免责声明目录">
+        <p class="legal-toc__label">ON THIS PAGE / 本页目录</p>
+        <nav>
+          <a href="#status">01 / 项目性质</a>
+          <a href="#affiliation">02 / 与 EA 和西木的关系</a>
+          <a href="#fiction">03 / 虚构内容</a>
+          <a href="#trademarks">04 / 商标与戏仿</a>
+          <a href="#opinion">05 / 观点与强烈语言</a>
+          <a href="#offers">06 / 招聘与商业信息</a>
+          <a href="#privacy">07 / 隐私与外部链接</a>
+          <a href="#liability">08 / 责任限制</a>
+          <a href="#notice">09 / 权利通知</a>
+          <a href="#changes">10 / 变更与联系</a>
+        </nav>
+        <a class="legal-toc__back" href="index.html">← 返回首页</a>
+      </aside>
+
+      <article class="legal-content">
+        <h2 class="visually-hidden">完整免责声明条款</h2>
+        <div class="legal-summary">
+          <p class="legal-summary__label">THE SHORT VERSION / 简短版</p>
+          <p><strong>FXXK EA 不是一家公司。</strong>它只是一个愤怒玩家的恶搞项目，与 EA 官方无关。我们只是怀念西木。站内游戏、新闻、招聘、数据全部为虚构，不提供任何真实商品、服务或职位。</p>
+          <p class="legal-summary__en">FXXK EA is a satirical fan project. It is not a company and is not affiliated with, endorsed by, or sponsored by Electronic Arts Inc., Westwood Studios, or any rights holder. All game, news, and recruitment content on this site is fictional. No real products or services are offered.</p>
+        </div>
+
+        <section id="status">
+          <p class="legal-section__index">01 / STATUS OF THE PROJECT</p>
+          <h2>这是一个恶搞项目，不是一家公司</h2>
+          <p>FXXK EA 是一个以游戏文化批评、怀旧与戏仿为目的的个人网络项目。它不是一个公司、工作室、游戏发行商、开发者、雇主、社团、慈善组织、投资标的或任何形式的注册实体，也未在任何司法辖区注册或登记。</p>
+          <p>站内出现的“公司”“工作室”“发行”“团队”“员工”“招聘”等称呼均为戏仿性虚构叙述，不构成对真实主体、职位、产品或商业关系的描述、要约或承诺。FXXK EA 也不代表任何反 EA 组织、玩家团体或集体行动——它只是一个个人恶搞项目。</p>
+        </section>
+
+        <section id="affiliation">
+          <p class="legal-section__index">02 / AFFILIATION</p>
+          <h2>与 EA、西木及权利人的关系</h2>
+          <p>本站与 Electronic Arts Inc.（EA）、Westwood Studios（西木工作室）及其母公司、子公司、关联方、员工、合作方没有任何隶属、代理、赞助、授权、认可或其他关联。</p>
+          <p>站内提及“EA”仅用于对相关商业行为的批评、评论与戏仿；不表示、也不应被理解为获得 EA 的授权，或代表 EA 发声。站内对西木的怀念是玩家个人情感的表达，不表示与西木工作室或其权利人存在任何合作或官方联系。</p>
+        </section>
+
+        <section id="fiction">
+          <p class="legal-section__index">03 / FICTIONAL CONTENT</p>
+          <h2>游戏、新闻与所有内容均为虚构</h2>
+          <p>站内三款“游戏”、游戏封面、新闻、发布日期、平台、数据、引述、人物、奖项、合作伙伴、开发计划、服务器安排和招聘岗位等均为虚构创作或戏仿内容，不对应任何真实事件、产品或承诺。</p>
+          <p>本站不提供任何真实游戏、下载、购买、预购、订阅、内测资格、客服、退款或其他产品或服务。所有“发售”“停运”“自建服务器”等表述均属于虚构叙事，不应作为购买、投资或参与任何活动的依据。</p>
+        </section>
+
+        <section id="trademarks">
+          <p class="legal-section__index">04 / TRADEMARKS &amp; PARODY</p>
+          <h2>商标、名称与戏仿说明</h2>
+          <p>《命令与征服：红色警戒》《植物大战僵尸》及其相关名称、角色、标识和作品元素，归其各自权利人所有。站内提及这些名称仅用于评论、批评、怀旧和戏仿，不主张任何所有权，也不表示任何授权、赞助或认可。</p>
+          <p>站内徽标为戏仿性图形，可能与现实商标存在相似之处，仅用于标识本恶搞项目，不构成商标使用或权利主张。其他商标和品牌归其各自权利人所有。</p>
+        </section>
+
+        <section id="opinion">
+          <p class="legal-section__index">05 / OPINION &amp; STRONG LANGUAGE</p>
+          <h2>观点、批评与强烈语言</h2>
+          <p>站内观点仅代表本恶搞项目创作者的个人表达，不代表任何雇主、组织、平台、客户或第三方。本站包含强烈、讽刺、挖苦性语言，包括针对 EA 的脏话；这是戏仿与批评表达的一部分，不代表对任何个人的仇恨或威胁。若你不接受此类内容，请停止浏览。</p>
+          <p>站内对作品、公司行为或行业现象的评论属于观点表达；涉及事实的叙述以公开信息为基础，但本站不保证其完整或最新。是否构成法律上的评论、戏仿或合理使用，需由有管辖权的机构依法判断。本页不构成法律意见。</p>
+        </section>
+
+        <section id="offers">
+          <p class="legal-section__index">06 / NO REAL OFFERS</p>
+          <h2>招聘、商业信息与真实交易</h2>
+          <p>“招聘”板块、职位描述、团队人数、融资、发行计划、合作提案等均为戏仿，不构成任何真实招聘、雇佣、合作、投资或商业要约。本站不销售商品或服务，不提供付费内容，也不收集支付信息。</p>
+          <p>请不要基于本站内容向任何个人或机构付款、投递真实简历或作出商业决定。本站没有真实客服渠道；与项目相关的讨论请通过下方 GitHub Issues 进行。</p>
+        </section>
+
+        <section id="privacy">
+          <p class="legal-section__index">07 / PRIVACY &amp; EXTERNAL LINKS</p>
+          <h2>隐私、Cookie 与外部链接</h2>
+          <p>本站不设置广告、分析或行为追踪脚本，不主动收集个人数据，也不使用 Cookie 进行追踪。本站托管于 GitHub Pages，托管服务商可能按照其自身政策记录技术访问日志，例如 IP 地址、请求时间与浏览器信息。</p>
+          <p>通过本站的 GitHub Issues 链接参与互动时，相关信息由 GitHub 处理且通常公开，请勿提交敏感个人信息。外部链接由第三方独立运营，本站不对其内容、隐私政策或可用性负责。</p>
+        </section>
+
+        <section id="liability">
+          <p class="legal-section__index">08 / LIABILITY</p>
+          <h2>内容准确性与责任限制</h2>
+          <p>本站内容按“现状”提供，仅供娱乐、评论与信息展示。我们尽力避免误导，但不保证内容完整、准确、及时、不侵权或持续可用。</p>
+          <p>对于因访问、使用或无法使用本站内容而产生的任何直接或间接损失，在法律允许的最大范围内，本项目不承担责任。本站包含强烈语言和讽刺内容，请根据自身情况判断是否适合浏览。</p>
+        </section>
+
+        <section id="notice">
+          <p class="legal-section__index">09 / RIGHTS NOTICE</p>
+          <h2>权利通知与内容调整</h2>
+          <p>如果你是相关商标、作品或其他权利的权利人，认为站内内容侵犯了你的权利或需要更正，请通过项目 GitHub Issues 联系我们，并提供具体页面与权利依据。我们会在核实后合理处理，包括修改、补充署名或移除相关内容。</p>
+          <p>我们尊重权利人的合理请求，但本声明不构成对任何责任的自认，也不影响适用法律赋予各方的权利。</p>
+        </section>
+
+        <section id="changes">
+          <p class="legal-section__index">10 / CHANGES &amp; CONTACT</p>
+          <h2>变更、适用与联系方式</h2>
+          <p>本免责声明可能随项目更新而调整，最新版本以本页为准。若本页存在不同语言版本，以中文版本为准。生效日期：2026 年 12 月 12 日。</p>
+          <p>这是本项目的完整免责声明。任何与项目相关的权利通知、内容更正或一般性讨论，请通过 GitHub Issues 联系。</p>
+          <a class="btn btn--ink" href="https://github.com/Fxxk-EA/fxxk-ea/issues" target="_blank" rel="noopener noreferrer">通过 GitHub Issues 联系 <span aria-hidden="true">↗</span></a>
+          <p class="legal-updated">LAST UPDATED / 最后更新：2026-12-12<br>FXXK EA IS A PARODY PROJECT. NOT A COMPANY. NOT AFFILIATED WITH EA.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="legal-footer">
+    <div class="shell legal-footer__inner">
+      <p>© 2026 FXXK EA — 一个愤怒玩家的恶搞项目。与 EA 官方及西木工作室无任何关联。</p>
+      <a href="index.html">返回 FXXK EA 首页 ↗</a>
+    </div>
+  </footer>
+</body>
+</html>

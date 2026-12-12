@@ -24,6 +24,7 @@
 ```text
 .
 ├─ index.html
+├─ disclaimer.html
 ├─ 404.html
 ├─ site.webmanifest
 ├─ sitemap.xml
@@ -38,6 +39,12 @@
       ├─ og-image.jpg
       └─ games/         # 三张原创 SVG 封面
 ```
+
+## 免责声明
+
+本站是一个愤怒玩家的戏仿与恶搞项目，不是公司，与 Electronic Arts Inc.、Westwood Studios 及任何权利人均无关联。站内游戏、新闻、招聘与数据全部为虚构，不提供任何真实商品或服务。
+
+首页 `#disclaimer` 提供摘要，完整条款见 [disclaimer.html](disclaimer.html)。如果权利人认为某些内容需要调整，可通过 GitHub Issues 联系。
 
 ## 本地预览
 
