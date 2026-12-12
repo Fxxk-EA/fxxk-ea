@@ -396,7 +396,7 @@ sup {
   background: var(--blue);
   color: var(--white);
   font-family: var(--font-mono);
-  font-size: 9.5px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -425,7 +425,7 @@ sup {
   background: transparent;
   cursor: pointer;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -614,7 +614,7 @@ sup {
   border: 1px solid transparent;
   cursor: pointer;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1790,7 +1790,7 @@ section[id] {
   border-bottom: 1px solid var(--studio-gold);
   color: var(--white);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1861,6 +1861,8 @@ section[id] {
 .studios__foot a {
   justify-self: end;
   color: var(--white);
+  font-size: 10.5px;
+  font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
   white-space: nowrap;
@@ -2523,7 +2525,7 @@ section[id] {
   color: var(--paper);
   cursor: pointer;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -2639,7 +2641,7 @@ body.menu-open {
   color: var(--white);
   cursor: pointer;
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -3416,7 +3418,7 @@ body.dialog-open {
 
   .menu-toggle {
     gap: 8px;
-    font-size: 8px;
+    font-size: 10.5px;
   }
 
   .hero__inner {
@@ -3463,7 +3465,7 @@ body.dialog-open {
   .btn {
     min-height: 48px;
     padding-inline: 20px;
-    font-size: 9px;
+    font-size: 12px;
   }
 
   .hero__facts {
