@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bilibiliDFYH.github.io/fxxk-ea/sitemap.xml
+Sitemap: https://fxxk-ea.github.io/fxxk-ea/sitemap.xml
