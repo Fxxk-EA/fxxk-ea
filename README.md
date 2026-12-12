@@ -2,6 +2,9 @@
 
 一家**虚构的**独立游戏发行商官网。项目模仿大型游戏发行商网站的视觉语言：巨大字号、深色画廊、金属徽标、编辑式排版；内容则反过来讲——完整的游戏、诚实的价格、不抽卡、不强制联网、关服后仍可游玩。
 
+**在线站点：** <https://bilibiliDFYH.github.io/fxxk-ea/>  
+**仓库：** <https://github.com/bilibiliDFYH/fxxk-ea>
+
 > FXXK EA 是虚构品牌。本项目是品牌网站与前端设计演示，与 Electronic Arts Inc. 无任何关联。
 
 ## 技术栈
