@@ -589,6 +589,79 @@
   line-height: 1.55;
 }
 
+.studio-fieldnote {
+  position: relative;
+  margin-top: clamp(48px, 6vw, 76px);
+  padding: clamp(28px, 4vw, 48px);
+  overflow: hidden;
+  border: 1px solid var(--line-dark);
+  background:
+    radial-gradient(circle at 86% 12%, rgba(11, 87, 239, 0.28), transparent 42%),
+    var(--ink);
+  color: var(--paper);
+  isolation: isolate;
+}
+
+.studio-fieldnote::before {
+  position: absolute;
+  top: -0.18em;
+  right: 0.02em;
+  z-index: -1;
+  content: "“";
+  color: rgba(243, 243, 238, 0.055);
+  font-family: var(--font-display);
+  font-size: clamp(240px, 30vw, 470px);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.studio-fieldnote__label {
+  color: var(--blue-bright);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.studio-fieldnote blockquote {
+  max-width: 1050px;
+  margin-top: 27px;
+  font-family: var(--font-cn);
+  font-size: clamp(21px, 2.7vw, 36px);
+  font-weight: 900;
+  line-height: 1.55;
+  letter-spacing: -0.03em;
+}
+
+.studio-fieldnote blockquote p + p {
+  margin-top: 0.42em;
+}
+
+.studio-fieldnote blockquote p:last-child {
+  color: var(--blue-pale);
+}
+
+.studio-fieldnote__attribution {
+  margin-top: 22px;
+  color: rgba(243, 243, 238, 0.62);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.06em;
+}
+
+.studio-fieldnote__fineprint {
+  max-width: 850px;
+  margin-top: 30px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line-dark);
+  color: rgba(243, 243, 238, 0.55);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  line-height: 1.8;
+}
+
 /* Focus ----------------------------------------------------------------- */
 
 .studio-section--dark {
