@@ -5,6 +5,7 @@
 网站模仿大型游戏发行商网站的视觉语言：巨大字号、深色画廊、金属徽标、编辑式排版；内容则是一封写给西木（Westwood Studios）的情书，也是一根竖给 EA 的中指。站内三款“游戏”和虚构子工作室 Westwood Studios Byte（WWSB）均为戏仿概念，不提供任何真实商品或服务。
 
 **在线站点：** <https://fxxk-ea.github.io/fxxk-ea/>  
+**WWSB 工作室档案：** <https://fxxk-ea.github.io/fxxk-ea/Studios/wwsb/>  
 **仓库：** <https://github.com/Fxxk-EA/fxxk-ea>
 
 > FXXK EA 是愤怒玩家的恶搞项目，与 Electronic Arts Inc. 及西木工作室无任何关联；相关名称与商标归其各自权利人所有。
@@ -25,6 +26,8 @@
 .
 ├─ index.html
 ├─ disclaimer.html
+├─ Studios/
+│  └─ wwsb/index.html   # Westwood Studios Byte 虚构工作室档案
 ├─ 404.html
 ├─ site.webmanifest
 ├─ sitemap.xml
