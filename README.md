@@ -2,7 +2,7 @@
 
 一个**愤怒玩家的恶搞项目**。与 EA 官方无关。我们只是怀念西木。去他妈的 EA，还我红警和植物大战僵尸。
 
-网站模仿大型游戏发行商网站的视觉语言：巨大字号、深色画廊、金属徽标、编辑式排版；内容则是一封写给西木（Westwood Studios）的情书，也是一根竖给 EA 的中指。站内三款“游戏”均为虚构概念，不提供任何真实商品或服务。
+网站模仿大型游戏发行商网站的视觉语言：巨大字号、深色画廊、金属徽标、编辑式排版；内容则是一封写给西木（Westwood Studios）的情书，也是一根竖给 EA 的中指。站内三款“游戏”和虚构子工作室 Westwood Studios Byte（WWSB）均为戏仿概念，不提供任何真实商品或服务。
 
 **在线站点：** <https://fxxk-ea.github.io/fxxk-ea/>  
 **仓库：** <https://github.com/Fxxk-EA/fxxk-ea>
@@ -42,7 +42,7 @@
 
 ## 免责声明
 
-本站是一个愤怒玩家的戏仿与恶搞项目，不是公司，与 Electronic Arts Inc.、Westwood Studios 及任何权利人均无关联。站内游戏、新闻、招聘与数据全部为虚构，不提供任何真实商品或服务。
+本站是一个愤怒玩家的戏仿与恶搞项目，不是公司，与 Electronic Arts Inc.、Westwood Studios 及任何权利人均无关联。站内游戏、子工作室（包括 WWSB）、新闻、招聘与数据全部为虚构，不提供任何真实商品或服务。
 
 首页 `#disclaimer` 提供摘要，完整条款见 [disclaimer.html](disclaimer.html)。如果权利人认为某些内容需要调整，可通过 GitHub Issues 联系。
 
